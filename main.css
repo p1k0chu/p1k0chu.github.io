@@ -1,0 +1,171 @@
+body {
+    background-image: url("img/pink-star-bg.webp");
+    background-size: 10em;
+
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.main {
+    background-color: #d5e1ff;
+    display: flex;
+    flex-direction: column;
+
+    width: 70%;
+    height: 80%;
+
+    & > * {
+        margin: 1em;
+    }
+}
+
+p {
+    margin-left: 1em;
+    margin-right: 1em;
+}
+
+.freespace {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid black;
+    width: min-content;
+    aspect-ratio: 1;
+    padding: 1em;
+
+    margin: auto;
+    background: url("img/x.webp");
+    background-repeat: no-repeat;
+    background-position: 50%;
+}
+
+.sidebar {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    width: 88px;
+    height: 100%;
+    background-color: hotpink;
+}
+
+.mincontent {
+    height: min-content;
+    width: min-content;
+}
+
+.fill88x31 {
+    width: 88px;
+    height: 31px;
+    object-fit: fill;
+}
+
+div.badges, .bottom-badges {
+    display: flex;
+    flex-wrap: wrap;
+
+    & > * {
+        margin: 1px 1px;
+    }
+}
+
+div.badges {
+    align-items: center;
+}
+
+.bottom-badges {
+    background-color: #676767;
+    align-self: center;
+    margin: auto 0 0 0;
+    flex-wrap: wrap-reverse;
+}
+
+div.h25 img {
+    height: 25px;
+}
+
+.bg-pink {
+    background-color: whitesmoke;
+}
+
+.bg-lightyellow {
+    background-color: lightyellow;
+}
+
+.fg-maroon {
+    color: maroon;
+}
+
+.bottom-border {
+    border-bottom: 1px solid black;
+}
+
+.circle {
+    border-radius: 100%;
+}
+
+.bg-lightsteelblue {
+    background-color: lightsteelblue;
+}
+
+.marquee-cont {
+    overflow: hidden;
+    width: 100%;
+    margin: 0 0;
+    padding: 0.5em 0;
+}
+
+.marquee-10, .marquee-3 {
+    display: flex;
+    width: max-content;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+.marquee-10 {
+    animation-name: marquee-10-scroll;
+}
+
+.marquee-3 {
+    animation-name: marquee-3-scroll;
+}
+
+.anim-1s {
+    animation-duration: 1s;
+}
+
+.anim-5s {
+    animation-duration: 5s;
+}
+
+.anim-7s {
+    animation-duration: 7s;
+}
+
+.marquee-10 > div, .marquee-3 > div {
+    display: flex;
+    padding: 0em 1em;
+}
+
+@keyframes marquee-10-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-10%);
+  }
+}
+
+@keyframes marquee-3-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-33.3333%);
+  }
+}

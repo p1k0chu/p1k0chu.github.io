@@ -17,6 +17,9 @@ body {
     display: flex;
     flex-direction: column;
 
+    max-width: 45em;
+    min-height: 45em;
+
     width: 70%;
     height: 80%;
 

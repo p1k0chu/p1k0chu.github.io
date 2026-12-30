@@ -33,6 +33,11 @@ p {
     margin-right: 1em;
 }
 
+p.nomargin {
+    margin: 0;
+    padding: 0;
+}
+
 .freespace {
     display: flex;
     justify-content: center;
